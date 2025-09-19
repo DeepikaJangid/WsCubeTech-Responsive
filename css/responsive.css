@@ -202,15 +202,13 @@
     }
 
     .s-d-content {
-        width: 174px;
-        /* flex-shrink: 0; */
+        width: 20%;
     }
 
-    /* .s-d-content:nth-child(3),
     .s-d-content:nth-child(4),
     .s-d-content:nth-child(5) {
-        display: none;
-    } */
+        display: none !important;
+    }
 
     .s-d-content h1 {
         font-size: 1.4rem;
@@ -478,6 +476,7 @@
         flex-direction: column;
         align-items: center;
         justify-content: center;
+        overflow: hidden;
     }
 
     .start-course h1 {

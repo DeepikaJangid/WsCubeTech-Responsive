@@ -1,0 +1,571 @@
+/* @media (max-width: 380px) {
+    .middle-right {
+        height: 100vh !important;
+    }
+
+    .circle {
+        height: 100%;
+        width: 100%;
+        border-radius: 50%;
+        background-color: #E9F5FF;
+        position: relative;
+    }
+
+    .form {
+        height: 85% !important;
+        width: calc(95% - 10px) !important;
+        left: 0% !important;
+        top: -0% !important;
+        margin: 50px 13px 0px;
+        padding: 70px 20px 0px !important;
+        box-shadow: 0px 2px 7px #13527f;
+    }
+} */
+
+@media (min-width: 0px) and (max-width: 768px) {
+    header {
+        box-shadow: 0px 0px 7px rgba(0, 0, 0, 0.4);
+    }
+
+    .inner-header {
+        width: 100%;
+        padding: 0px 15px;
+    }
+
+    .logo {
+        height: 70px;
+        width: 120px;
+    }
+
+    .logo img {
+        height: 100%;
+        width: 100%;
+    }
+
+    .chat {
+        display: none;
+    }
+
+    .call {
+        display: none;
+    }
+
+    .mobile-call {
+        display: flex;
+        align-items: center;
+        text-transform: capitalize;
+        color: #27AE60;
+        font-weight: 400;
+        border-radius: 8px;
+        border: 1px solid #27AE60;
+        gap: 10px;
+        padding: 8px 10px;
+        background-color: white;
+        font-size: 0.9rem;
+        cursor: pointer;
+        box-shadow: 0px 1px 2px 0 #1018280D;
+    }
+
+    .signUp {
+        padding: 8px 10px;
+        background: linear-gradient(to right, #0ACEFE, #2699FB);
+        text-transform: capitalize;
+        font-weight: 500;
+        font-size: 0.9rem;
+        color: White;
+        border: none;
+        box-shadow: 0px 1px 2px 0 #1018280D;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    .header-right {
+        margin-top: 5px;
+    }
+
+    /* header css ends*/
+
+    /* middle-container */
+    .middle-container {
+        width: 100%;
+        padding: 0px 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .middle-left h1 {
+        margin-top: 0px;
+        font-size: 1.87rem;
+        line-height: 50px;
+        background-size: 271px 23px;
+        background-position-x: 34px;
+        background-position-y: 77px;
+        margin-bottom: 15px;
+    }
+
+    .middle-left p {
+        font-size: 1rem;
+        margin-bottom: 10px;
+    }
+
+    #m-l-laptop-p {
+        display: none;
+    }
+
+    .middle-left ul li {
+        font-size: 1rem;
+        line-height: 30px;
+    }
+
+    .middle-left ul li img {
+        height: 20px;
+        width: 20px;
+    }
+
+    .book-demo {
+        justify-content: space-between;
+        margin-top: 30px;
+    }
+
+    .book,
+    .carriculum {
+        padding: 15px 15px;
+        font-size: 0.8rem;
+    }
+
+    .carriculum {
+        gap: 0;
+    }
+
+    .carriculum img {
+        height: 22px;
+        width: 22px;
+    }
+
+    /* middle left ends here */
+
+    .middle-right {
+        z-index: 888;
+        position: fixed;
+        top: -100%;
+        right: 0%;
+        width: 100%;
+        background-color: transparent;
+    }
+
+    .body-class {
+        overflow: hidden !important;
+    }
+
+    .register-form {
+        top: 12%;
+    }
+
+    .circle {
+        position: static;
+        height: calc(100vh - 80px) !important;
+        width: 100%;
+        border-radius: 0%;
+        height: calc(100vh - 100px);
+        background-color: rgba(0, 0, 0, 0.7);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .form {
+        width: 95%;
+        position: static;
+        padding: 80px 25px 0px;
+        box-shadow: 0px 2px 7px #13527f;
+    }
+
+    .register {
+        margin-top: 20px;
+    }
+
+    /* middle right ends here */
+
+    /* student data css starts here */
+    .student-data {
+        width: 100%;
+        overflow: hidden;
+        margin: 60px 0px 10px;
+        padding: 0px 30px;
+        gap: 60px;
+        /* justify-content: initial; */
+    }
+
+    .student-content {
+        width: 20%;
+    }
+
+    .s-d-content {
+        width: 174px;
+        /* flex-shrink: 0; */
+    }
+
+    /* .s-d-content:nth-child(3),
+    .s-d-content:nth-child(4),
+    .s-d-content:nth-child(5) {
+        display: none;
+    } */
+
+    .s-d-content h1 {
+        font-size: 1.4rem;
+    }
+
+    .s-d-content span {
+        font-size: 0.9rem;
+    }
+
+    /* highlight div */
+    .highlight {
+        padding: 10px 15px 0px;
+        width: 100%;
+    }
+
+    .high-heading {
+        width: 100% !important;
+    }
+
+    .high-h1,
+    .career-h1,
+    .career-h1 {
+        width: 100% !important;
+        text-align: center;
+        font-size: 1.87rem;
+        margin-top: 30px;
+    }
+
+    .high-span,
+    .top-span {
+        display: none;
+    }
+
+    .high-courses {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding-top: 20px;
+        width: 100%;
+        padding-bottom: 5px !important;
+    }
+
+    .dg-marketing {
+        width: calc(100%);
+        padding: 15px 10px 30px;
+        flex-wrap: wrap !important;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .dg-card {
+        height: 100%;
+        width: calc(50% - 20px);
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .dg-card p {
+        margin: 20px 0px 10px;
+    }
+
+    /* .dg-card:nth-child(3),
+    .dg-card:nth-child(4) {
+        display: none;
+    } */
+
+    .course-name {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .course-icon {
+        height: 50px;
+        width: 50px;
+    }
+
+    .course-data h3 {
+        font-size: 1rem;
+        margin: 2px;
+    }
+
+    .course-data span {
+        font-size: 0.8rem;
+    }
+
+    .book-class {
+        width: inherit;
+        padding: 30px 0px 40px !important;
+    }
+
+    .course-name:nth-child(5),
+    .course-name:nth-child(6) {
+        display: none;
+    }
+
+    /* highlight div ends */
+
+    /* career div */
+    .career-h1 {
+        line-height: 43px;
+    }
+
+    /* certificate */
+
+    .inner-certified {
+        width: 100%;
+        padding-top: 30px !important;
+        padding-bottom: 30px !important;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .certified-left .high-h1 {
+        margin-top: 0px !important;
+    }
+
+    .certified-left .book {
+        display: none;
+    }
+
+    .cer-row {
+        display: none;
+    }
+
+    .certified-right {
+        width: 100%;
+        padding: 10px 27px 0px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .dot-img {
+        left: 2%;
+    }
+
+    .circle-img {
+        display: none;
+    }
+
+    .certificate {
+        position: static;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .certificate-img {
+        width: inherit;
+        height: inherit;
+    }
+
+    /* curri-row */
+    .curri-row {
+        display: none;
+    }
+
+    .intro-detail {
+        flex-direction: column;
+    }
+
+    .intro-detail li {
+        font-size: 1rem !important;
+        line-height: 30px !important;
+        margin-bottom: 13px;
+    }
+
+    .intro-detail li img {
+        height: 23px;
+        width: 23px;
+    }
+
+    /* learn-dg starts */
+    .learn-dg {
+        padding-top: 1px;
+    }
+
+    .learn-dg h1 {
+        margin-bottom: 2px;
+    }
+
+    /* why learn dg starts */
+    .why-learn-dg {
+        width: 100%;
+        height: 100%;
+        padding: 0px 20px;
+        margin-top: 20px;
+    }
+
+    .why-learn-dg-card {
+        height: 100%;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .why-learn-dg-card:first-child,
+    .why-learn-dg-card:last-child {
+        display: none;
+    }
+
+    .why-learn-icon {
+        height: 45px;
+        width: 45px;
+
+    }
+
+    .why-learn-icon img {
+        height: 100%;
+        width: 100%;
+    }
+
+    .why-learn-dg-card p {
+        margin: 15px 0px;
+    }
+
+    /* review section starts here */
+
+    .review {
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+        padding: 0px 15px;
+        margin-bottom: 20px !important;
+    }
+
+    .comment-card {
+        height: 100%;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .profile img {
+        height: 50px;
+        width: 50px;
+    }
+
+    .profile p {
+        font-size: 1.2rem !important;
+    }
+
+    .profile span {
+        font-size: 0.9rem !important;
+    }
+
+    .name {
+        line-height: 10px !important;
+    }
+
+    .comment-card p {
+        line-height: 25px !important;
+    }
+
+    /* start course section starts */
+    .start-course {
+        width: 100%;
+        height: 100%;
+        margin: 40px 0px;
+        padding: 40px 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .start-course h1 {
+        font-size: 2.2rem;
+        text-align: center;
+    }
+
+    .start-course p {
+        display: none;
+    }
+
+    .start-course .book-class,
+    .faq .book-class {
+        width: 100% !important;
+        margin: 0;
+        padding: 0 !important;
+        padding-top: 10px !important;
+    }
+
+    .left-img {
+        left: -30%;
+    }
+
+    .right-img {
+        top: 4%;
+        right: -25%;
+    }
+
+    /* digital marketing course starts here */
+    .faq {
+        padding: 0px 15px 30px;
+    }
+
+    .faq h1 {
+        margin: 10px 0px;
+        padding-top: 40px !important;
+    }
+
+    .faq-row1 {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .faq-heading {
+        padding: 10px 0px;
+    }
+
+    .faq-heading b {
+        padding: 0;
+    }
+
+    .faq-rows {
+        width: inherit;
+    }
+
+    /* top-companies section */
+    .hiring {
+        padding: 0px 10px;
+    }
+
+    .footer-logo {
+        width: 100%;
+        padding-top: 20px;
+    }
+
+    footer p {
+        font-size: 1rem;
+        padding: 0px 15px;
+    }
+
+    .footer-border {
+        margin: 20px 0px;
+    }
+}
+
+
+
+/* laptop */
+@media (min-width:1200px) {
+    .signUp {
+        display: none;
+    }
+
+    .mobile-call {
+        display: none;
+    }
+
+    #m-l-mobile-p {
+        display: none;
+    }
+}

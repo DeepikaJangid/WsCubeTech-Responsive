@@ -1,0 +1,762 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    border-radius: 8px;
+    color: #0A2134;
+}
+
+header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    z-index: 999;
+    margin-bottom: 10px;
+}
+
+.inner-header {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    padding-top: 10px;
+}
+
+.header-right {
+    display: flex;
+    gap: 20px;
+}
+
+.chat {
+    display: flex;
+    align-items: center;
+    text-transform: capitalize;
+    color: #27AE60;
+    font-weight: 400;
+    border-radius: 8px;
+    border: 1px solid #27AE60;
+    gap: 10px;
+    padding: 10px 18px;
+    background-color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0px 1px 2px 0 #1018280D;
+}
+
+.call {
+    height: 44px;
+    padding: 10px 18px;
+    background: linear-gradient(to right, #0ACEFE, #2699FB);
+    text-transform: capitalize;
+    font-weight: 500;
+    font-size: 16px;
+    color: White;
+    border: none;
+    box-shadow: 0px 1px 2px 0 #1018280D;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* header ends here */
+
+.middle-container {
+    display: flex;
+    max-width: 1200px;
+    margin: auto;
+    justify-content: space-between;
+    padding: 0 10px;
+}
+
+.middle-left {
+    padding-top: 20px;
+}
+
+.middle-left h1 {
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 68px;
+    background-image: url(../images/Vector\ 63.png);
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-size: 399px 23px;
+    color: #0A2134;
+    margin: 20px 0 20px 0;
+}
+
+.middle-left span {
+    background-image: linear-gradient(to right, #0ACEFE, #2699FB);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    /* with these three properties you can apply color to a image */
+
+    /* color: #2699FB; */
+}
+
+.middle-left p {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 35px;
+    color: #0A2134;
+    margin-bottom: 10px;
+}
+
+.middle-left ul li {
+    font-size: 22px;
+    line-height: 45px;
+    color: #0A2134;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 7px;
+}
+
+.book-demo {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.book {
+    background: linear-gradient(to left, #2699FB, #0ACEFE);
+    padding: 16px 48px;
+    border: none;
+    border-radius: 8px;
+    gap: 8px;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    box-shadow: 0px 4px 14px 2px #2699FB61;
+    cursor: pointer;
+}
+
+.carriculum {
+    gap: 10px;
+    padding: 16px 28px;
+    border-radius: 8px;
+    background-color: white;
+    color: #0A2134;
+    font-size: 18px;
+    font-weight: 500;
+    border: 1px solid #D0D5DD;
+    box-shadow: 0px 1px 3px 0px #1018280F;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* middle left ends here */
+
+.middle-right {
+    overflow: hidden;
+}
+
+.circle {
+    height: 552px;
+    width: 552px;
+    border-radius: 50%;
+    background-color: #E9F5FF;
+    position: relative;
+}
+
+.form {
+    height: 492px;
+    width: 410px;
+    background-color: white;
+    position: absolute;
+    left: 70px;
+    bottom: 30px;
+    box-shadow: 0px 1px 3px 0px #1018281A;
+    border-radius: 8px;
+    gap: 24px;
+    padding: 110px 40px 0;
+}
+
+.form p {
+    font-size: 14px;
+    color: #0A2134;
+    font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+.phone {
+    width: 100%;
+    height: 44px;
+    border-radius: 8px;
+    border: 1px solid #D0D5DD;
+    box-shadow: 0px 1px 2px 0px #1018280D;
+    padding: 10px 14px;
+    margin-top: 8px;
+    margin-bottom: 25px;
+    outline: none;
+    color: #0A2134;
+}
+
+::placeholder {
+    color: #43505B;
+    font-size: 16px;
+}
+
+.phone {
+    display: flex;
+    padding-left: 10px;
+    gap: 8px;
+}
+
+.register {
+    box-shadow: 0px 6px 14px 0px #2699FB40;
+    border-radius: 8px;
+    width: 100%;
+    height: 44px;
+    border: none;
+    color: white;
+    font-weight: 500;
+    font-size: 16px;
+    background: linear-gradient(to left, #0ACEFE, #2699FB);
+    cursor: pointer;
+}
+
+/* middle conatiner ends here */
+
+/* students-data css */
+
+.student-data {
+    max-width: 1200px;
+    height: 146px;
+    margin: 80px auto;
+    border-radius: 8px;
+    box-shadow: 0px 4px 80px -2px #002F5814;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.s-d-content {
+    width: 174px;
+    text-align: center;
+}
+
+.s-d-content h1 {
+    color: #2699FB;
+    font-weight: 700;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.s-d-content span {
+    font-size: 16px;
+    color: #43505B;
+    font-weight: 400;
+}
+
+/* highlight css */
+
+.highlight {
+    width: 100%;
+    background-color: #F7FAFF;
+    padding: 70px 0;
+}
+
+.high-heading {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.high-h1 {
+    max-width: 1200px;
+    margin: 0px auto 20px;
+    color: #0A2134;
+    font-weight: 700;
+    font-size: 36px;
+}
+
+.high-span {
+    max-width: 1200px;
+    display: flex;
+    margin: 0px auto 20px;
+    color: #0A2134;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.high-courses {
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.course-name {
+    width: 370px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 14px 2px #002F5814;
+    display: flex;
+    padding: 15px;
+    align-items: center;
+    gap: 15px;
+}
+
+.course-icon {
+    height: 86px;
+    width: 86px;
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.one {
+    background-image: url(../images/Paper.png);
+    background-color: #e9f8ff;
+}
+
+.two {
+    background-image: url(../images/Star.png);
+    background-color: #fff4ef;
+}
+
+.three {
+    background-image: url(../images/Video.png);
+    background-color: #fbf0fd;
+}
+
+.four {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-image: url(../images/download.svg); */
+    color: #61DD9C;
+    font-size: 35px;
+    background-color: #f0fcf6;
+}
+
+.five {
+    background-image: url(../images/Document.png);
+    background-color: #f1f1fc;
+}
+
+.six {
+    background-image: url(../images/Chat.png);
+    background-color: #fdefef;
+}
+
+.course-data h3 {
+    margin-bottom: 12px;
+}
+
+.book-class {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+}
+
+/* top career/dg marketing css */
+
+.career-h1 {
+    max-width: 1200px;
+    font-size: 44px;
+    text-align: center;
+    font-weight: 700;
+    line-height: 55px;
+    margin: 70px auto 20px;
+}
+
+.top-span {
+    max-width: 1200px;
+    display: flex;
+    justify-content: center;
+    color: #0A2134;
+    font-weight: 400;
+    font-size: 18px;
+    margin: 0 auto 10px;
+}
+
+.dg-marketing {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    padding: 40px 0 65px 0;
+}
+
+.dg-card {
+    width: 270px;
+    height: 278px;
+    box-shadow: 0px 4px 20px -2px #002F5814;
+    border: 1px solid #F2F4F7;
+    border-radius: 8px;
+    padding: 40px 20px;
+}
+
+.dg-icon {
+    height: 56px;
+    width: 56px;
+    box-shadow: 0px 1px 2px 4px #1018280F;
+}
+
+.dg-one {
+    background-image: url(../images/Edit\ Square.png);
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.dg-card p {
+    color: #0A2134;
+    font-weight: 600;
+    letter-spacing: 2%;
+    font-size: 18px;
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+.dg-card span {
+    font-size: 15px;
+    font-weight: 400;
+}
+
+/* certified css */
+
+.outer-certified {
+    background-color: #F7FAFF;
+    width: 100%;
+}
+
+.inner-certified {
+    max-width: 1200px;
+    margin: auto;
+    padding: 70px 0 70px 0;
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+}
+
+.cer-row {
+    width: 570px;
+    box-shadow: 0px 4px 20px -2px #002F5814;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    margin-bottom: 22px;
+}
+
+.cer-row-icon {
+    height: 74px;
+    width: 74px;
+    background-color: #e9f5ff;
+}
+
+.row-icon-one {
+    background-image: url(../images/Ticket\ Star.png);
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.certified-right {
+    position: relative;
+    padding: 18px 0px 0px 28px;
+}
+
+.dot-img {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.circle-img {
+    position: absolute;
+    transform: translate(257px, 470px);
+}
+
+.certificate {
+    width: 436px;
+    height: 617px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 3;
+}
+
+/* curriculum css */
+
+.curri-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    max-width: 1200px;
+    margin: 25px auto 10px;
+}
+
+.curri-intro {
+    padding: 15px;
+    font-size: 18px;
+    font-weight: 600;
+    height: 54px;
+}
+
+.curri-intro:hover {
+    background-color: #F2F4F7;
+    border-bottom: 3px solid #2699FB;
+    border-radius: 0;
+    cursor: pointer;
+}
+
+.intro-detail {
+    max-width: 1200px;
+    margin: auto;
+    box-shadow: 0px 4px 20px -2px #002F5814;
+    display: flex;
+    padding: 25px 30px 40px;
+    justify-content: space-between;
+}
+
+.intro-detail ul li {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 50px;
+}
+
+.intro-detail ul img {
+    margin-right: 15px;
+}
+
+/* why learn dg css */
+
+.learn-dg {
+    width: 100%;
+    background-color: #F7FAFF;
+    padding-top: 70px;
+}
+
+.why-learn-dg {
+    max-width: 1200px;
+    margin: 40px auto 0px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-around;
+}
+
+.why-learn-dg-card {
+    width: 370px;
+    height: 284px;
+    box-shadow: 0px 1px 5px 2px #1018280D;
+    padding: 40px 20px;
+    background-color: white;
+}
+
+.why-learn-icon {
+    height: 64px;
+    width: 64px;
+}
+
+.why-learn-dg-card p {
+    color: #0A2134;
+    font-weight: 600;
+    letter-spacing: 2%;
+    font-size: 18px;
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+.why-learn-dg-card span {
+    font-size: 15px;
+    font-weight: 400;
+}
+
+/* review-card css*/
+
+.review {
+    max-width: 1200px;
+    margin: 30px auto 40px;
+    display: flex;
+    /* gap: 30px; */
+    justify-content: space-around;
+}
+
+.comment-card {
+    width: 570px;
+    height: 285px;
+    border: 1px solid #F2F4F7;
+    box-shadow: 0px 4px 20px -2px #002F5814;
+    padding: 30px 20px;
+}
+
+.comment-card p {
+    color: black;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.name {
+    width: 307px;
+    height: 54px;
+    margin-left: 15px;
+}
+
+/* are you ready to start your course css  */
+
+.start-course {
+    max-width: 1200px;
+    margin: 100px auto 80px;
+    height: 384px;
+    background: linear-gradient(to bottom, #0ACEFE, #2699FB);
+    padding: 70px 0;
+    position: relative;
+}
+
+.left-img {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.right-img {
+    position: absolute;
+    right: 0;
+    bottom: -20px;
+}
+
+.start-course h1 p {
+    color: white;
+}
+
+.start-course h1 {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 53px;
+    text-transform: capitalize;
+    text-align: center;
+    margin-bottom: 7px;
+}
+
+.start-course p {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 30px;
+    text-align: center;
+}
+
+.faq {
+    width: 100%;
+    background-color: #F7FAFF;
+    /* background-image: linear-gradient(to bottom, #0ACEFE, #2699FB);     */
+}
+
+.faq-row1 {
+    width: 770px;
+    margin: auto;
+    background-color: #fff;
+    padding: 20px 30px 30px;
+    box-shadow: 0px 1px 2px 0px #1018280D;
+    margin-top: 35px;
+    border: 1px solid #2699FB;
+}
+
+.faq-row1 b {
+    font-weight: 600;
+    color: #2699FB;
+    font-size: 18px;
+    padding-bottom: 18px;
+}
+
+.faq-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 10px 0px 0px;
+}
+
+.dash-icon {
+    height: 1px;
+    width: 13px;
+    border-bottom: 3px solid #2699FB;
+    cursor: pointer;
+}
+
+.plus-icon {
+    cursor: pointer;
+}
+
+.faq-row1 p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.faq-rows {
+    width: 770px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px 30px;
+    box-shadow: 0px 1px 2px 0px #1018280D;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hiring {
+    max-width: 1200px;
+    margin: auto;
+    margin-bottom: 30px;
+    /* border: 1px solid #2699FB; */
+}
+
+.hiring img {
+    width: 100%;
+}
+
+footer {
+    width: 100%;
+    background-color: #0A2540;
+    border-radius: 0;
+}
+
+.footer-logo {
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.footer-border {
+    border-bottom: 1px solid #ffffff42;
+    margin: 30px 0 20px;
+}
+
+footer a {
+    color: white;
+    text-decoration: underline;
+}
+
+footer p {
+    color: white;
+    max-width: 1200px;
+    margin: auto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+}
